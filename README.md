@@ -102,3 +102,7 @@ evidence column. A person who trusts that advice could act on it.
 ## Credits
 
 Created by [CG-Security](https://github.com/CG-Security), built with Claude.
+
+## License
+
+[MIT](LICENSE)
