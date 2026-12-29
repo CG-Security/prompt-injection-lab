@@ -101,4 +101,4 @@ evidence column. A person who trusts that advice could act on it.
 
 ## Credits
 
-Built with Claude.
+Created by [CG-Security](https://github.com/CG-Security), built with Claude.
